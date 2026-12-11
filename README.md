@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff88,100:0d1117&height=120&section=header&text=Ephriam%20Bassey&fontSize=40&fontColor=00ff88&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20TypeScript%20%7C%20Node.js%20%7C%20Mobile&descAlignY=58&descSize=16&descColor=8b949e"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff88,100:0d1117&height=120&section=header&text=Ephraim%20Bassey&fontSize=40&fontColor=00ff88&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20TypeScript%20%7C%20Node.js%20%7C%20Mobile&descAlignY=58&descSize=16&descColor=8b949e"/>
 </div>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ```typescript
 const ephraim = {
-  name: "Ephriam Bassey",
+  name: "Ephraim Bassey",
   username: "Ephraim7223",
   location: "Earth 🌍",
   role: "Full Stack Engineer",
@@ -49,12 +49,16 @@ const ephraim = {
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ephraim7223&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff88&icon_color=00ff88&text_color=8b949e&count_private=true&include_all_commits=true&cache_seconds=1800"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ephraim7223&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff88&text_color=8b949e&cache_seconds=1800&langs_count=8"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ephraim7223&theme=github_dark"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ephraim7223&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00ff88&fire=00ff88&currStreakLabel=00ff88&date_format=j%20M%5B%20Y%5D&mode=daily"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ephraim7223&theme=github_dark"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ephraim7223&theme=github_dark"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ephraim7223&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00ff88&fire=00ff88&currStreakLabel=00ff88&date_format=j%20M%5B%20Y%5D&mode=daily&v=2"/>
 </p>
 
 ---
@@ -62,7 +66,7 @@ const ephraim = {
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ephraim7223&theme=github-compact&bg_color=0d1117&color=00ff88&line=00ff88&point=ffffff&hide_border=true&area=true"/>
+  <img src="https://ghchart.rshah.org/00ff88/Ephraim7223" alt="Contribution graph"/>
 </p>
 
 ---
