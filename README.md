@@ -49,20 +49,6 @@ const ephraim = {
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="profile-summary-card-output/github_dark/0-profile-details.svg"/>
-</p>
-
-<p align="center">
-  <img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" width="48%"/>
-  <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" width="48%"/>
-</p>
-
-<p align="center">
-  <img src="profile-summary-card-output/github_dark/3-stats.svg" width="48%"/>
-  <img src="profile-summary-card-output/github_dark/4-productive-time.svg" width="48%"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Ephraim7223&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00ff88&fire=00ff88&currStreakLabel=00ff88&date_format=j%20M%5B%20Y%5D&mode=daily&v=3"/>
 </p>
 
